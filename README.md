@@ -1,4 +1,7 @@
 # East African Cross-Border Trade & Logistics Intelligence Pipeline 🚚
+<p align="center">
+  <img src="banner.jpg" alt="The East African Cross-Border Trade & Logistics Intelligence Platform Banner" width="100%">
+</p>
 
 ---
 
