@@ -1,7 +1,9 @@
 # East African Cross-Border Trade & Logistics Intelligence Pipeline 🚚
+
 <p align="center">
-  <img src="banner.jpg" alt="The East African Cross-Border Trade & Logistics Intelligence Platform Banner" width="100%">
+  <img src="banner.jpg" width="100%" alt="East Africa Logistics Intelligence Platform Banner">
 </p>
+
 
 ---
 
@@ -26,7 +28,7 @@ To solve these visibility challenges, this project builds an automated, multi-st
 
 ## 💻 Technology Used
 * **Programming Language:** Python 3.14
-* **Data Processing & Analytics:** Pandas, NumPy
+* *Data Processing & Analytics:** Pandas, NumPy
 * **Relational Database & ORM:** MySQL Server 8.0, MySQL Workbench, SQLAlchemy, MySQL Connector
 * **Web Dashboard Framework:** Streamlit
 * **Version Control:** Git & GitHub
